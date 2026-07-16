@@ -1,0 +1,24 @@
+cpython-3.15.0b3-macos-aarch64-none                 <download available>
+cpython-3.15.0b3+freethreaded-macos-aarch64-none    <download available>
+cpython-3.14.6-macos-aarch64-none                   /usr/local/bin/python3.14 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14
+cpython-3.14.6-macos-aarch64-none                   /usr/local/bin/python3 -> ../../../Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+cpython-3.14.6-macos-aarch64-none                   /Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14
+cpython-3.14.6-macos-aarch64-none                   /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 -> python3.14
+cpython-3.14.6-macos-aarch64-none                   <download available>
+cpython-3.14.6+freethreaded-macos-aarch64-none      <download available>
+cpython-3.13.14-macos-aarch64-none                  <download available>
+cpython-3.13.14+freethreaded-macos-aarch64-none     <download available>
+cpython-3.12.13-macos-aarch64-none                  <download available>
+cpython-3.11.15-macos-aarch64-none                  <download available>
+cpython-3.10.20-macos-aarch64-none                  <download available>
+cpython-3.9.25-macos-aarch64-none                   <download available>
+cpython-3.9.6-macos-aarch64-none                    /usr/bin/python3
+cpython-3.8.20-macos-aarch64-none                   <download available>
+pypy-3.11.15-macos-aarch64-none                     <download available>
+pypy-3.10.16-macos-aarch64-none                     <download available>
+pypy-3.9.19-macos-aarch64-none                      <download available>
+pypy-3.8.16-macos-aarch64-none                      <download available>
+graalpy-3.12.0-macos-aarch64-none                   <download available>
+graalpy-3.11.0-macos-aarch64-none                   <download available>
+graalpy-3.10.0-macos-aarch64-none                   <download available>
+graalpy-3.8.5-macos-aarch64-none                    <download available>
